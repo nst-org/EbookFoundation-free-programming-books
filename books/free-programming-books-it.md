@@ -164,7 +164,7 @@
 * [Fondamenti di informatica - Java - Eserciziario](http://www.dei.unipd.it/~filira/fi/etc/eserciziario.pdf) (PDF)
 * [Guida a Java 8](http://twiki.di.uniroma1.it/pub/Metod_prog/RS_INFO/lezioni.html)
 * [Guida Java](http://www.html.it/guide/guida-java/?cref=development) (HTML)
-* [Java 7](https://it.wikibooks.org/wiki/Java) - Wikibooks
+* [Java 7](https://it.wikibooks.org/wiki/Java) - Wikibooks (HTML)
 * [Java 9 e 10, la guida](https://www.html.it/guide/java-9-la-guida/) (HTML)
 * [Java Mattone dopo Mattone](http://www.istitutopalatucci.it/libri/scienze/Java%20-%20Mattone%20dopo%20mattone.pdf) - Massimiliano Tarquini (PDF)
 * [Materiale extra online de "Il nuovo Java"](https://www.nuovojava.it/assets/download/nuovoJava-materiale_extra_online.pdf) - Claudio De Sio Cesari (PDF)
