@@ -1,5 +1,7 @@
 ### Index
 
+Podcasts are primarily audio programs about programming topics. Screencasts are recorded videos that demonstrate programming concepts, tools, or workflows.
+
 * [Android](#android)
 * [C#](#csharp)
 * [C++](#cpp)
